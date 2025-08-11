@@ -21,9 +21,3 @@ This project implements an **ETL (Extract, Transform, Load)** pipeline for retai
 - **Jupyter Notebook** (Development environment)  
 
 ---
-## Clone this repository
-
-
-
-**git clone https://github.com/yourusername/Retail_Data_ETL.git**
-**cd Retail_Data_ETL**
